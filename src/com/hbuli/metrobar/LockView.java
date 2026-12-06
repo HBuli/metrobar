@@ -294,7 +294,7 @@ public class LockView extends View {
 
     @Override
     public boolean onTouchEvent(MotionEvent e) {
-        float s = Math.min(getWidth() / 1280f, getHeight() / 2772f);
+        float s = getWidth() / 1280f;
         float x = e.getX() / s, y = e.getY() / s;
         if (e.getAction() == MotionEvent.ACTION_DOWN) {
             downY = y;

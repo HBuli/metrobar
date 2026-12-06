@@ -119,7 +119,7 @@ public class PanelView extends View {
     @Override
     protected void onDraw(Canvas c) {
         final float W = 1280f;
-        float s = Math.min(getWidth() / 1280f, getHeight() / 2772f);
+        float s = getWidth() / 1280f;
         c.save();
         c.scale(s, s);
         // 背景
@@ -526,7 +526,7 @@ public class PanelView extends View {
 
     @Override
     public boolean onTouchEvent(MotionEvent e) {
-        float s = Math.min(getWidth() / 1280f, getHeight() / 2772f);
+        float s = getWidth() / 1280f;
         float x = e.getX() / s, y = e.getY() / s;
         if (e.getAction() == MotionEvent.ACTION_DOWN) {
             downY = y;

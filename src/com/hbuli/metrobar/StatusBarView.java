@@ -103,7 +103,7 @@ public class StatusBarView extends View {
     @Override
     protected void onDraw(Canvas c) {
         final float W = 1280f;                       // 设计基准宽度
-        float s = Math.min(getWidth() / 1280f, getHeight() / 170f);
+        float s = getWidth() / 1280f;
         c.save();
         c.scale(s, s);
         final float CY = 62f;            // METROV 截图：文字/图标垂直中心 y=62
@@ -275,7 +275,7 @@ public class StatusBarView extends View {
     @Override
     public boolean onTouchEvent(android.view.MotionEvent e) {
         if (e.getAction() == android.view.MotionEvent.ACTION_DOWN) {
-            downY = e.getY() / Math.min(getWidth() / 1280f, getHeight() / 170f);
+            downY = e.getY() / (getWidth() / 1280f);
             long now = System.currentTimeMillis();
             if (now - lastTap > 250) {
                 lastTap = now;
