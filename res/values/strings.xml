@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MetroBar</string>
+    <string name="acc_desc">MetroBar 用无障碍服务判断前台应用是否全屏，全屏时自动隐藏自绘状态栏。不读取任何界面内容。</string>
+</resources>
