@@ -12,5 +12,5 @@ cd build && rm -f classes.dex && unzip -o -q classes.zip && cd ..
 cp build/base.apk build/unsigned.apk
 zip -q -j build/unsigned.apk build/classes.dex
 $BT/zipalign -f 4 build/unsigned.apk build/aligned.apk
-$BT/apksigner sign --ks ../module/build/metrovfix.jks --ks-pass pass:metrov123 --key-pass pass:metrov123 --out MetroBar.apk build/aligned.apk
+$BT/apksigner sign --ks lib/metrovfix.jks --ks-pass pass:metrov123 --key-pass pass:metrov123 --out MetroBar.apk build/aligned.apk
 ls -lh MetroBar.apk
